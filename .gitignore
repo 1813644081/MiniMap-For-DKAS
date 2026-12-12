@@ -1,0 +1,26 @@
+# Build outputs and local test inputs
+/out/
+/bin/
+/obj/
+/dev/
+/verification/*/
+*.exe
+*.dll
+*.pdb
+*.log
+*.dmp
+*.bin
+*.dkas
+*.dkas_prefab
+*.tsv
+*.zip
+!/release/MiniMap-For-DKAS-*.zip
+/frame-*.png
+/map-*.png
+/live-*.png
+__pycache__/
+*.pyc
+.vs/
+*.user
+Thumbs.db
+Desktop.ini

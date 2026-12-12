@@ -1,0 +1,12 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.cs text eol=lf
+*.manifest -text whitespace=cr-at-eol
+*.ps1 text eol=crlf
+*.txt text eol=lf
+*.png binary
+*.zip binary
+release/*.zip export-ignore

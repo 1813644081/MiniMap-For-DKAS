@@ -1,0 +1,4 @@
+PASS  Actor filters, inactive/dead entries, nearest and bearing
+PASS  GameFeed replay | motion, facing, door, hostage, reinforcements, results, reload, online gate and damaged samples
+PASS  Off-screen window | 1500 frames | GDI 26 -> 26 | 1.837 ms/frame | resize, hide, show, styles
+PASS  84 local map layouts | 672 rendered frames | 2688 corner placements
